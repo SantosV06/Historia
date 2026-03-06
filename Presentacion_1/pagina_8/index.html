@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Gracias por su Atención</title>
+
+    <!-- FAVICON -->
+  <link rel="icon" type="image/jpeg" href="../../assets/img/LogoUTP.jpeg">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+
+  <style>
+    body {
+      overflow: hidden;
+      background: radial-gradient(
+        circle at top,
+        #2d1746 0%,
+        #12081e 55%,
+        #09030f 100%
+      );
+    }
+
+    .cover {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 60px;
+    }
+
+    .titulo {
+      font-size: 3.2rem;
+      font-weight: 900;
+      color: var(--dorado);
+      text-shadow: 0 6px 35px rgba(212,175,55,0.35);
+      margin-bottom: 20px;
+    }
+
+    .subtitulo {
+      font-size: 1.2rem;
+      color: #e0e0e0;
+      margin-bottom: 40px;
+    }
+
+    .grupo {
+      font-size: 1rem;
+      color: #cccccc;
+      margin-bottom: 10px;
+    }
+
+    .nav-bottom {
+      position: absolute;
+      bottom: 30px;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      padding: 0 60px;
+    }
+
+    .nav-bottom a {
+      background: linear-gradient(135deg, var(--morado), #3d1c5e);
+      color: white;
+      padding: 12px 24px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 500;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+      transition: all 0.3s ease;
+    }
+
+    .nav-bottom a:hover {
+      background: var(--dorado);
+      color: var(--negro);
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 768px) {
+      .titulo {
+        font-size: 2.3rem;
+      }
+
+      .subtitulo {
+        font-size: 1rem;
+      }
+
+      .nav-bottom {
+        padding: 0 20px;
+        bottom: 15px;
+      }
+
+      .nav-bottom a {
+        font-size: 0.85rem;
+        padding: 10px 18px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="cover">
+
+  <div class="titulo">
+    ¡Gracias por escuchar nuestra presentación!
+  </div>
+
+  <div class="subtitulo">
+    Historia de Panamá · Universidad Tecnológica de Panamá
+  </div>
+
+  <div class="grupo">
+    Grupo #5 · 1IB112
+  </div>
+
+</main>
+
+<div class="nav-bottom">
+  <a href="../pagina_7/index.html">⬅ Anterior</a>
+  <a href="../../index.html">Finalizar ➜</a>
+</div>
+
+</body>
+</html>

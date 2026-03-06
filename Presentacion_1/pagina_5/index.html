@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Creación de la República de Panamá</title>
+
+    <!-- FAVICON -->
+  <link rel="icon" type="image/jpeg" href="../../assets/img/LogoUTP.jpeg">
+  <link rel="stylesheet" href="../../assets/css/style.css">
+
+  <style>
+    body {
+      overflow: hidden;
+      background: radial-gradient(
+        circle at top,
+        #2d1746 0%,
+        #12081e 55%,
+        #09030f 100%
+      );
+    }
+
+    .cover {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 70px;
+      text-align: center;
+    }
+
+    .titulo {
+      font-size: 2.6rem;
+      font-weight: 800;
+      color: var(--dorado);
+      margin-bottom: 18px;
+      text-shadow: 0 4px 25px rgba(212,175,55,0.25);
+    }
+
+    .texto {
+      max-width: 880px;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: #f1f1f1;
+      text-align: justify;
+      margin-bottom: 30px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 25px;
+      max-width: 880px;
+      width: 100%;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 18px;
+      padding: 25px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 20px 45px rgba(0,0,0,0.45);
+      text-align: left;
+    }
+
+    .card h3 {
+      color: var(--dorado);
+      margin-bottom: 12px;
+      font-size: 1.2rem;
+    }
+
+    .card ul li {
+      font-size: 0.95rem;
+      margin-bottom: 8px;
+      color: #f1f1f1;
+    }
+
+    .nav-bottom {
+      position: absolute;
+      bottom: 25px;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      padding: 0 60px;
+    }
+
+    .nav-bottom a {
+      background: linear-gradient(135deg, var(--morado), #3d1c5e);
+      color: white;
+      padding: 11px 20px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    .nav-bottom a:hover {
+      background: var(--dorado);
+      color: var(--negro);
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 768px) {
+      .cover {
+        padding: 20px;
+      }
+
+      .titulo {
+        font-size: 2rem;
+      }
+
+      .texto {
+        font-size: 0.9rem;
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+
+      .nav-bottom {
+        padding: 0 20px;
+        bottom: 15px;
+      }
+
+      .nav-bottom a {
+        font-size: 0.85rem;
+        padding: 9px 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="cover">
+
+  <div class="titulo">
+    Creación de la República de Panamá
+  </div>
+
+  <div class="texto">
+    Tras el acto de separación del 3 de noviembre de 1903, Panamá inició formalmente su
+    vida como una nación independiente y soberana. Este acontecimiento marcó el fin de
+    su condición como departamento colombiano y dio paso a la construcción de un Estado
+    con instituciones propias, capacidad de autogobierno y proyección internacional.
+    <br><br>
+    La creación de la República significó el inicio de la organización política del país,
+    la redacción de una Constitución y el reconocimiento de Panamá como sujeto del derecho
+    internacional. A partir de este momento, el Istmo pudo tomar decisiones sobre su
+    desarrollo político, económico y social, sentando las bases del Panamá moderno.
+  </div>
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Ventajas del nuevo Estado</h3>
+      <ul>
+        <li>Autonomía política y administrativa</li>
+        <li>Reconocimiento internacional como nación soberana</li>
+        <li>Organización de instituciones propias</li>
+        <li>Impulso al desarrollo económico y comercial</li>
+        <li>Fortalecimiento de la identidad nacional</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>Desventajas del período</h3>
+      <ul>
+        <li>Dependencia inicial de potencias extranjeras</li>
+        <li>Limitaciones a la soberanía plena</li>
+        <li>Debilidad militar del nuevo Estado</li>
+        <li>Desigualdad en la distribución de beneficios económicos</li>
+        <li>Retos políticos y sociales en la consolidación nacional</li>
+      </ul>
+    </div>
+
+  </div>
+
+</main>
+
+<div class="nav-bottom">
+  <a href="../pagina_4/index.html">⬅ Volver</a>
+  <a href="../pagina_6/index.html">Siguiente ➜</a>
+</div>
+
+</body>
+</html>

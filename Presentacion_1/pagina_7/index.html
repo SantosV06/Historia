@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Bibliografía</title>
+
+  <!-- FAVICON -->
+  <link rel="icon" type="image/jpeg" href="../../assets/img/LogoUTP.jpeg">
+
+  <!-- CSS GLOBAL -->
+  <link rel="stylesheet" href="../../assets/css/style.css">
+
+  <style>
+    body {
+      overflow: hidden;
+      background: radial-gradient(
+        circle at top,
+        #2d1746 0%,
+        #12081e 55%,
+        #09030f 100%
+      );
+    }
+
+    .cover {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 60px;
+      text-align: center;
+    }
+
+    .titulo {
+      font-size: 2.6rem;
+      font-weight: 800;
+      color: var(--dorado);
+      margin-bottom: 25px;
+      text-shadow: 0 4px 25px rgba(212,175,55,0.25);
+    }
+
+    .contenido {
+      max-width: 1000px;
+      width: 100%;
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 20px;
+      padding: 30px 40px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 20px 45px rgba(0,0,0,0.45);
+      text-align: left;
+      color: #f1f1f1;
+      font-size: 0.95rem;
+      line-height: 1.6;
+    }
+
+    .contenido h3 {
+      color: var(--dorado);
+      margin-top: 18px;
+      margin-bottom: 8px;
+      font-size: 1.1rem;
+    }
+
+    .contenido ul {
+      margin-left: 20px;
+      margin-bottom: 10px;
+    }
+
+    .contenido li {
+      margin-bottom: 6px;
+      word-break: break-word;
+    }
+
+    .contenido a {
+      color: #9fd3ff;
+      text-decoration: none;
+    }
+
+    .contenido a:hover {
+      text-decoration: underline;
+    }
+
+    .nav-bottom {
+      position: absolute;
+      bottom: 25px;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      padding: 0 60px;
+    }
+
+    .nav-bottom a {
+      background: linear-gradient(135deg, var(--morado), #3d1c5e);
+      color: white;
+      padding: 11px 22px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    .nav-bottom a:hover {
+      background: var(--dorado);
+      color: var(--negro);
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 768px) {
+      .cover {
+        padding: 20px;
+      }
+
+      .titulo {
+        font-size: 2rem;
+      }
+
+      .contenido {
+        font-size: 0.85rem;
+        padding: 22px 20px;
+      }
+
+      .nav-bottom {
+        padding: 0 20px;
+        bottom: 15px;
+      }
+
+      .nav-bottom a {
+        font-size: 0.85rem;
+        padding: 9px 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="cover">
+
+  <div class="titulo">
+    Bibliografía
+  </div>
+
+  <div class="contenido">
+
+    <h3>Libros</h3>
+    <ul>
+      <li>McCullough, D. (1977). <em>The path between the seas: The creation of the Panama Canal, 1870–1914</em>. Simon & Schuster.</li>
+      <li>Pizzurno, P., & Araúz, C. (1996). <em>Historia de Panamá</em>. Editorial Universitaria.</li>
+    </ul>
+
+    <h3>Fuentes web</h3>
+    <ul>
+      <li>Embajada de Panamá. (s. f.). <em>Separación de Panamá de Colombia</em>. <a href="https://embajadadepanama.org/pages/historia/separacion-de-colombia.php" target="_blank">https://embajadadepanama.org/pages/historia/separacion-de-colombia.php</a></li>
+      <li>Embajada de Panamá. (s. f.). <em>Unión de Panamá a Colombia</em>. <a href="https://embajadadepanama.org/pages/historia/union-a-colombia.php" target="_blank">https://embajadadepanama.org/pages/historia/union-a-colombia.php</a></li>
+      <li>History.com Editors. (s. f.). <em>Panama declares independence</em>. <a href="https://www.history.com/this-day-in-history/november-3/panama-declares-independence" target="_blank">https://www.history.com/this-day-in-history/november-3/panama-declares-independence</a></li>
+      <li>Señal Colombia. (s. f.). <em>Separación de Colombia y Panamá: historia, antecedentes y consecuencias</em>. <a href="https://www.senalcolombia.tv/general/separacion-colombia-panama-historia-antecedentes-consecuencias-protagonistas" target="_blank">https://www.senalcolombia.tv/general/separacion-colombia-panama-historia-antecedentes-consecuencias-protagonistas</a></li>
+      <li>Wikipedia. (s. f.). <em>Separación de Panamá de Colombia</em>. <a href="https://es.wikipedia.org/wiki/Separaci%C3%B3n_de_Panam%C3%A1_de_Colombia" target="_blank">https://es.wikipedia.org/wiki/Separaci%C3%B3n_de_Panam%C3%A1_de_Colombia</a></li>
+    </ul>
+
+    <h3>Imágenes utilizadas (uso académico)</h3>
+    <ul>
+      <li><strong>Geovani Herrera:</strong> Acta de Independencia de Panamá (1903); Acorazado USS <em>Wisconsin</em> (1903); Inicio de la construcción del Canal de Panamá.</li>
+      <li><strong>Alexandra Charles:</strong> Mapa de la Gran Colombia; Motivos de la separación de Panamá de Colombia.</li>
+    </ul>
+
+  </div>
+
+</main>
+
+<div class="nav-bottom">
+  <a href="../pagina_6/index.html">⬅ Volver</a>
+  <a href="../pagina_8/index.html">Siguiente ➜</a>
+</div>
+
+</body>
+</html>

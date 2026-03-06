@@ -1,0 +1,187 @@
+/* ===============================
+   VARIABLES DE COLOR – UTP
+================================ */
+:root {
+  --morado: #5b2c83;
+  --dorado: #d4af37;
+  --verde: #1e7f43;
+  --negro: #111111;
+  --rojo: #a4161a;
+  --gris: #f4f4f4;
+  --blanco: #ffffff;
+}
+
+/* ===============================
+   RESET BÁSICO
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===============================
+   BODY GENERAL
+================================ */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: var(--gris);
+  color: var(--negro);
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+/* ===============================
+   LOGO UTP
+================================ */
+.logo {
+  position: fixed;
+  top: 20px;
+  left: 20px;
+  width: 80px;
+}
+
+/* ===============================
+   MENÚ SUPERIOR
+================================ */
+.menu {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: var(--morado);
+  padding: 10px 18px;
+  border-radius: 8px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+  z-index: 1000;
+}
+
+.menu a {
+  color: var(--blanco);
+  margin: 0 8px;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+.menu a:hover {
+  color: var(--dorado);
+}
+
+.menu a.active {
+  color: var(--dorado);
+  font-weight: 700;
+}
+
+/* ===============================
+   CONTENEDOR SLIDE
+================================ */
+.slide {
+  max-width: 900px;
+  margin: 140px auto 60px;
+  background: var(--blanco);
+  padding: 50px 60px;
+  border-radius: 14px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+/* ===============================
+   TÍTULOS
+================================ */
+.slide h1 {
+  font-size: 2.2rem;
+  color: var(--morado);
+  margin-bottom: 20px;
+  border-bottom: 3px solid var(--dorado);
+  padding-bottom: 10px;
+}
+
+.slide h2 {
+  font-size: 1.4rem;
+  color: var(--verde);
+  margin-top: 30px;
+  margin-bottom: 12px;
+}
+
+/* ===============================
+   TEXTO
+================================ */
+.slide p {
+  font-size: 1.05rem;
+  margin-bottom: 18px;
+  text-align: justify;
+}
+
+/* ===============================
+   LISTAS
+================================ */
+.slide ul {
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+
+.slide ul li {
+  margin-bottom: 8px;
+}
+
+/* ===============================
+   TABLAS (por si las usas)
+================================ */
+.slide table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+.slide table th,
+.slide table td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+}
+
+.slide table th {
+  background: var(--morado);
+  color: var(--blanco);
+}
+
+/* ===============================
+   PIE / NOTAS
+================================ */
+.note {
+  margin-top: 25px;
+  padding: 15px 20px;
+  background: #fff7e6;
+  border-left: 5px solid var(--dorado);
+  font-size: 0.95rem;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+
+  .logo {
+    width: 60px;
+  }
+
+  .menu {
+    top: 10px;
+    right: 10px;
+    padding: 8px 12px;
+  }
+
+  .menu a {
+    font-size: 0.85rem;
+    margin: 0 5px;
+  }
+
+  .slide {
+    margin: 120px 15px 40px;
+    padding: 30px 25px;
+  }
+
+  .slide h1 {
+    font-size: 1.7rem;
+  }
+}

@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Presentación #2 | Movimiento Socioambiental</title>
+
+  <link rel="icon" type="image/jpeg" href="../assets/img/LogoUTP.jpeg">
+  <link rel="stylesheet" href="../assets/css/style.css">
+
+  <style>
+    body {
+      overflow: hidden;
+      background: radial-gradient(
+        circle at top,
+        #1f3d2b 0%,
+        #10251a 55%,
+        #0a1410 100%
+      );
+    }
+
+    .logo,
+    .logo-facultad {
+      background: #ffffff;
+      padding: 8px;
+      border-radius: 50%;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.35);
+    }
+
+    .logo {
+      top: 25px;
+      left: 25px;
+    }
+
+    .logo-facultad {
+      position: fixed;
+      top: 25px;
+      right: 25px;
+      width: 75px;
+    }
+
+    .universidad {
+      position: absolute;
+      top: 35px;
+      width: 100%;
+      text-align: center;
+      font-weight: 600;
+      letter-spacing: 1px;
+      color: #c8f0d2;
+      font-size: 0.95rem;
+      text-transform: uppercase;
+    }
+
+    .cover {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 80px;
+    }
+
+    .asignatura {
+      font-size: 0.95rem;
+      color: var(--verde);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+
+    .titulo {
+      font-size: 3.4rem;
+      font-weight: 800;
+      color: var(--dorado);
+      margin-bottom: 10px;
+      text-shadow: 0 4px 25px rgba(212,175,55,0.25);
+    }
+
+    .grupo {
+      font-size: 1.2rem;
+      color: #ffffff;
+      margin-bottom: 25px;
+      font-weight: 500;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.15);
+      border-radius: 18px;
+      padding: 30px 45px;
+      max-width: 650px;
+      backdrop-filter: blur(10px);
+      box-shadow: 0 20px 45px rgba(0,0,0,0.45);
+    }
+
+    .integrantes {
+      font-size: 1rem;
+      line-height: 1.8;
+      color: #f1f1f1;
+    }
+
+    .integrantes strong {
+      color: var(--dorado);
+    }
+
+    .extra {
+      margin-top: 20px;
+      font-size: 0.95rem;
+      color: #ddd;
+    }
+
+    .nav-bottom {
+      position: absolute;
+      bottom: 30px;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      padding: 0 60px;
+    }
+
+    .nav-bottom a {
+      background: linear-gradient(135deg, var(--morado), #3d1c5e);
+      color: white;
+      padding: 12px 22px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 500;
+      box-shadow: 0 8px 25px rgba(0,0,0,0.4);
+      transition: all 0.3s ease;
+    }
+
+    .nav-bottom a:hover {
+      background: var(--dorado);
+      color: var(--negro);
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 768px) {
+
+      .logo { width: 55px; top: 15px; left: 15px; }
+      .logo-facultad { width: 55px; top: 15px; right: 15px; }
+
+      .cover { padding: 20px; }
+
+      .titulo { font-size: 2rem; }
+
+      .grupo { font-size: 1rem; }
+
+      .card {
+        padding: 22px 18px;
+        width: 100%;
+      }
+
+      .integrantes { font-size: 0.9rem; }
+
+      .extra { font-size: 0.85rem; }
+
+      .nav-bottom {
+        bottom: 15px;
+        padding: 0 20px;
+      }
+
+      .nav-bottom a {
+        padding: 10px 16px;
+        font-size: 0.85rem;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+<img src="../assets/img/LogoUTP.jpeg" alt="Universidad Tecnológica de Panamá" class="logo">
+<img src="../assets/img/logo-facultad.png" alt="Facultad de Ciencias y Tecnología" class="logo-facultad">
+
+<div class="universidad">
+  Universidad Tecnológica de Panamá
+</div>
+
+<main class="cover">
+
+  <div class="asignatura">
+    Historia de Panamá
+  </div>
+
+  <div class="titulo">
+    Movimiento Socioambiental en Panamá
+  </div>
+
+  <div class="grupo">
+    Grupo #5
+  </div>
+
+  <div class="card">
+
+    <div class="integrantes">
+      <strong>Felipe Santo</strong> – 4-836-1303 (Coordinador)<br>
+      Dylan Barahona – 8-1031-2292<br>
+      Alexandra Charles – 8-829-1929<br>
+      Geovani Herrera – 8-1040-885
+    </div>
+
+    <div class="extra">
+      <strong>Grupo:</strong> 1IB112<br>
+      <strong>Profesora:</strong> Angela Jiménez<br>
+      <strong>Fecha de Entrega:</strong> Febrero 2026
+    </div>
+
+  </div>
+
+</main>
+
+<div class="nav-bottom">
+  <a href="../index.html">⬅ Volver al Inicio</a>
+  <a href="pagina_1/index.html">Siguiente ➜</a>
+</div>
+
+</body>
+</html>

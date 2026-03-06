@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Acta de Independencia de Panamá</title>
+
+  <!-- FAVICON -->
+  <link rel="icon" type="image/jpeg" href="../../assets/img/LogoUTP.jpeg">
+
+  <!-- CSS GLOBAL -->
+  <link rel="stylesheet" href="../../assets/css/style.css">
+
+  <style>
+    body {
+      overflow: hidden;
+      background: radial-gradient(
+        circle at top,
+        #2d1746 0%,
+        #12081e 55%,
+        #09030f 100%
+      );
+    }
+
+    .cover {
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      padding: 60px;
+      text-align: center;
+    }
+
+    .titulo {
+      font-size: 2.6rem;
+      font-weight: 800;
+      color: var(--dorado);
+      margin-bottom: 20px;
+      text-shadow: 0 4px 25px rgba(212,175,55,0.25);
+    }
+
+    .imagen-doc {
+      max-width: 420px;
+      width: 100%;
+      border-radius: 16px;
+      box-shadow: 0 20px 45px rgba(0,0,0,0.6);
+      border: 1px solid rgba(255,255,255,0.2);
+      margin-bottom: 18px;
+    }
+
+    .descripcion {
+      max-width: 750px;
+      font-size: 0.95rem;
+      line-height: 1.6;
+      color: #f1f1f1;
+    }
+
+    .nav-bottom {
+      position: absolute;
+      bottom: 25px;
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      padding: 0 60px;
+    }
+
+    .nav-bottom a {
+      background: linear-gradient(135deg, var(--morado), #3d1c5e);
+      color: white;
+      padding: 11px 22px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: all 0.3s ease;
+    }
+
+    .nav-bottom a:hover {
+      background: var(--dorado);
+      color: var(--negro);
+      transform: translateY(-2px);
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .cover {
+        padding: 20px;
+      }
+
+      .titulo {
+        font-size: 2rem;
+      }
+
+      .imagen-doc {
+        max-width: 280px;
+      }
+
+      .descripcion {
+        font-size: 0.85rem;
+      }
+
+      .nav-bottom {
+        padding: 0 20px;
+        bottom: 15px;
+      }
+
+      .nav-bottom a {
+        font-size: 0.85rem;
+        padding: 9px 15px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<main class="cover">
+
+  <div class="titulo">
+    Acta de Independencia de Panamá
+  </div>
+
+  <img 
+    src="../../assets/img/Acta_Independencia.png"
+    alt="Acta de Independencia de Panamá de 1903"
+    class="imagen-doc"
+  >
+
+  <div class="descripcion">
+    Documento histórico mediante el cual se proclamó oficialmente la separación de Panamá
+    de Colombia el <strong>3 de noviembre de 1903</strong>.  
+    El Acta de Independencia representa la voluntad del pueblo panameño de constituirse
+    como una nación libre, independiente y soberana, marcando el nacimiento de la
+    República de Panamá.
+  </div>
+
+</main>
+
+<div class="nav-bottom">
+  <a href="../pagina_3/index.html">⬅ Volver</a>
+  <a href="../pagina_4/index.html">Siguiente ➜</a>
+</div>
+
+</body>
+</html>
